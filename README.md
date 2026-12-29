@@ -26,6 +26,14 @@ Mail Chat is a desktop app for Windows and Mac that reads your Microsoft 365 mai
 
 </div>
 
+<div align="center">
+
+[![Watch the Mail Chat trailer](docs/promo-preview.gif)](docs/promo-share.mp4)
+
+**[Watch the 60-second trailer](docs/promo-share.mp4)**
+
+</div>
+
 ## Download
 
 Get the latest version from the [Releases page](https://github.com/Omar2-8/mail-chat/releases/latest).
